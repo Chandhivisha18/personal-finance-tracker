@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Personal Finance Tracker
 
 The web app now supports **device-only offline mode** as an installable PWA. Its runtime data is encrypted in browser IndexedDB, and its dashboard, accounts, transactions, budgets, goals, recurring transactions, assistant, reports, and backup tools do not require the FastAPI server.
@@ -117,3 +118,6 @@ docker compose up --build
 ```
 
 The API will run on port `8000` and PostgreSQL on port `5432`. Replace the development JWT secret before storing real financial data.
+=======
+# personal-finance-tracker
+>>>>>>> origin/main

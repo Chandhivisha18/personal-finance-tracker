@@ -1,0 +1,65 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Local databases and private financial data
+*.db
+*.sqlite
+*.sqlite3
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node.js dependencies
+node_modules/
+
+# Expo local files
+.expo/
+.expo-shared/
+
+# Build outputs and generated packages
+dist/
+build/
+web-build/
+*.zip
+*.apk
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Virtual environments anywhere in the project
+**/.venv/
+**/venv/
+
+# Local backups
+backups/
+**/backups/
+
+# Local AI/editor configuration
+.claude/
+**/.claude/
+
+# Virtual environments anywhere
+**/.venv/
+**/venv/
+
+# Local backups
+backups/
+**/backups/
+
+# Local AI/editor configuration
+.claude/
+**/.claude/
